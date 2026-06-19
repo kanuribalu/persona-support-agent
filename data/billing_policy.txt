@@ -1,0 +1,124 @@
+BILLING AND PAYMENT POLICY
+Last Updated: January 2025
+
+=======================================================
+SUBSCRIPTION PLANS AND PRICING
+=======================================================
+
+Free Tier:
+- Cost: $0/month
+- API Calls: 1,000 per month
+- Rate Limit: 60 requests/minute
+- Support: Community forum only
+
+Pro Tier:
+- Cost: $49/month or $470/year (save 20%)
+- API Calls: 50,000 per month
+- Rate Limit: 500 requests/minute
+- Support: Email support (48-hour response)
+
+Enterprise Tier:
+- Cost: Custom pricing (contact sales)
+- API Calls: Unlimited
+- Rate Limit: Negotiated
+- Support: Dedicated account manager + SLA guarantee
+
+=======================================================
+PAYMENT METHODS ACCEPTED
+=======================================================
+
+We accept the following payment methods:
+- All major credit cards (Visa, Mastercard, American Express)
+- Debit cards with Visa or Mastercard logo
+- PayPal
+- Wire transfer (Enterprise customers only, minimum $500)
+- Company purchase orders (Enterprise only)
+
+All payments are processed securely through Stripe.
+We do not store your credit card details on our servers.
+
+=======================================================
+BILLING CYCLE
+=======================================================
+
+Monthly Plans:
+- Billed on the same date each month as your sign-up date
+- Example: If you signed up on the 15th, you are billed on the 15th every month
+
+Annual Plans:
+- Billed once per year on the anniversary of your sign-up date
+- 20% discount compared to monthly billing
+
+Invoices are sent automatically to your registered email address
+within 24 hours of each successful payment.
+
+=======================================================
+REFUND POLICY
+=======================================================
+
+Standard Refund Policy:
+- Refund requests must be submitted within 7 days of the billing date
+- Refunds are issued to the original payment method
+- Processing time: 5-10 business days after approval
+
+Eligible for Refund:
+- First-time subscription charges (within 7 days)
+- Accidental double charges
+- System outages exceeding 4 hours during your billing period
+- Service was unusable due to a verified platform bug
+
+NOT Eligible for Refund:
+- Requests made after 7 days of billing
+- Partial month usage after cancellation
+- Exceeding API limits is not grounds for refund
+
+To request a refund:
+1. Log in to your Dashboard
+2. Navigate to Billing → Request Refund
+3. Select the charge and reason
+4. Submit — our team reviews within 2 business days
+
+=======================================================
+BILLING DISPUTES
+=======================================================
+
+If you notice an unexpected or duplicate charge:
+
+Step 1: Check your invoice history at Dashboard → Billing → Invoices
+Step 2: Compare the charge date and amount against your plan
+Step 3: If discrepancy found, click "Dispute This Charge" on the invoice
+Step 4: Provide a brief description (50-200 words)
+Step 5: Our billing team will investigate and respond within 3 business days
+
+Dispute Resolution Timeline:
+- Initial review: 1-2 business days
+- Investigation: 2-3 business days
+- Resolution and refund (if applicable): 5-10 business days total
+
+For urgent billing issues affecting your service, contact:
+billing@example.com — monitored 9am-6pm Monday to Friday
+
+=======================================================
+ACCOUNT CANCELLATION
+=======================================================
+
+To cancel your subscription:
+1. Go to Dashboard → Settings → Subscription
+2. Click "Cancel Subscription"
+3. Select your reason (optional)
+4. Confirm cancellation
+
+After cancellation:
+- Your access continues until the end of the current billing period
+- No further charges will be made
+- Your data is retained for 30 days after cancellation
+- You can reactivate at any time within the 30-day window
+
+=======================================================
+TAX AND INVOICING
+=======================================================
+
+- Prices shown are exclusive of applicable taxes
+- GST/VAT is applied based on your billing country
+- Business customers can add their Tax ID in Dashboard → Billing → Tax Info
+- Tax-exempt organizations can upload documentation for review

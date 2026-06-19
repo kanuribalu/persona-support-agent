@@ -1,0 +1,28 @@
+# Secret keys - NEVER upload this to GitHub
+.env
+
+# ChromaDB local vector database (large binary files)
+chroma_db/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment folder
+venv/
+env/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
