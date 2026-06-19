@@ -21,9 +21,18 @@
 # =============================================================================
 
 import os
+
+# Disable ChromaDB's anonymous telemetry BEFORE importing chromadb.
+# This prevents chromadb from loading its opentelemetry/protobuf telemetry
+# module, which conflicts with the protobuf version Streamlit Cloud uses
+# and causes a "TypeError: Descriptors cannot be created directly" crash.
+os.environ["ANONYMIZED_TELEMETRY"] = "False"
+os.environ["CHROMA_TELEMETRY_IMPL"] = "none"
+
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from google import genai
 import chromadb
+from chromadb.config import Settings
 from src.config import (
     GEMINI_API_KEY, EMBEDDING_MODEL, CHROMA_DB_DIR,
     CHROMA_COLLECTION_NAME, CHUNK_SIZE, CHUNK_OVERLAP, TOP_K
@@ -45,7 +54,12 @@ class LocalRAGPipeline:
         self.client = genai.Client(api_key=GEMINI_API_KEY)
 
         # ChromaDB client — saves data to ./chroma_db folder on disk
-        self.chroma_client = chromadb.PersistentClient(path=CHROMA_DB_DIR)
+        # anonymized_telemetry=False stops chromadb from trying to load its
+        # opentelemetry exporter, which is what crashes on Streamlit Cloud.
+        self.chroma_client = chromadb.PersistentClient(
+            path=CHROMA_DB_DIR,
+            settings=Settings(anonymized_telemetry=False)
+        )
 
         # Create or load existing collection (like a database table)
         self.collection = self.chroma_client.get_or_create_collection(
